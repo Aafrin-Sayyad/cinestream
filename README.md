@@ -147,7 +147,7 @@ Base image URL: `https://image.tmdb.org/t/p/w500`
 
 ## Live Demo
 
-Deployed on Vercel: [your-vercel-link-here]
+Deployed on Vercel: (https://cinestream-delta-sepia.vercel.app/)
 
 ---
 
